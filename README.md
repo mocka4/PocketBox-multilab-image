@@ -46,6 +46,13 @@ pip install .
 - Anyone who prefers **practical learning**
 
 ---
+pocketbox commands:
+pocketbox build
+pocketbox run --name<unique name> --fg(foreground)
+pocketbox ps
+pocketbox inspect <container name>
+pocketbox logs <container name>
+pocketbox exec <container name> "command"
 
 ## ⚙️ Installation & Setup
 
