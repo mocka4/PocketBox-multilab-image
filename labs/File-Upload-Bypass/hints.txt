@@ -1,0 +1,8 @@
+Hint 1:
+The server checks file extensions.
+
+Hint 2:
+Can a file have two extensions?
+
+Hint 3:
+Try something like shell.php.png

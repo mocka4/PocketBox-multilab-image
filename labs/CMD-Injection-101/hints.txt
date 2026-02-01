@@ -1,0 +1,6 @@
+Hint 1:
+The server runs: ping -c 1 <your_input>
+
+Hint 2:
+What if you add a second command?
+

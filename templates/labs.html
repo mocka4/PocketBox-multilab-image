@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Available Labs</h2>
+
+{% for lab in labs %}
+<div class="card">
+    <h3>{{ lab.name }}</h3>
+    <p>{{ lab.description }}</p>
+
+    <span class="badge {{ lab.difficulty|lower }}">{{ lab.difficulty }}</span>
+    <span>⭐ {{ lab.points }} pts</span>
+
+    <br><br>
+    <a href="{{ url_for('labs.lab_detail', slug=lab.slug) }}">
+        <button>View Lab</button>
+    </a>
+</div>
+{% endfor %}
+
+{% endblock %}

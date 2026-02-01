@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <style>
+        body { background:#0f172a; color:white; font-family:Arial; text-align:center; padding-top:80px; }
+        .card { background:#1e293b; padding:30px; border-radius:10px; display:inline-block; }
+        .flag { margin-top:20px; color:#22c55e; font-weight:bold; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Hello {{ user }}</h2>
+        <p>Role: {{ role }}</p>
+        <div class="flag">{{ flag }}</div>
+    </div>
+</body>
+</html>

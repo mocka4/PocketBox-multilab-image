@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <h2>{{ lab.name }}</h2>
+    <p>{{ lab.description }}</p>
+
+    <p>
+        <span class="badge {{ lab.difficulty|lower }}">{{ lab.difficulty }}</span>
+        ⭐ {{ lab.points }} pts
+    </p>
+
+    <a href="{{ url_for('labs.download_lab', filename=lab.zip_filename) }}">
+        <button>⬇ Download Lab</button>
+    </a>
+</div>
+{% endblock %}

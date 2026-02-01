@@ -1,0 +1,4 @@
+1. Look at the "session_data" cookie in your browser.
+2. The cookie contains encoded JSON data.
+3. Can you change your role from "user" to "admin"?
+4. Base64 is not encryption.

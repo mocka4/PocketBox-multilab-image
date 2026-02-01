@@ -1,0 +1,5 @@
+Hint 1:
+The application builds an SQL query directly from your input.
+
+Hint 2:
+What happens if the WHERE condition always becomes true?
